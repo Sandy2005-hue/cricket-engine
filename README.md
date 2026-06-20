@@ -11,4 +11,4 @@ Designed a fully functional, logic-driven cricket simulation engine that models 
 **How to Run:**
 1. Clone the repository.
 2. Run `pip install -r requirements.txt` to install Pandas.
-3. Run `python c_game.py` to start the engine.
+3. Run `python c_game.py` (or whatever your file is named) to start the engine.
